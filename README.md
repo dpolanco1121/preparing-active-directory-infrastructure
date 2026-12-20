@@ -21,11 +21,11 @@ a step-by-step guide on how to create and prepare an Active Directory Infrastruc
 - Windows Server 2022
 - Windows 10 (21H2)
 
-<h2>High-Level Deployment and Configuration Steps</h2>
+<h2>Steps for Active Directory and Infrastructure</h2>
 
-- Step 1
-- Step 2
-- Step 3
+- Set up a Domain Controller virtual machine in Azure
+- Set up a client Virtual machine
+- ping client to domain control to confirm connection
 - Step 4
 
 <h2>Deployment and Configuration Steps</h2>
