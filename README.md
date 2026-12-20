@@ -58,8 +58,17 @@ Now we will create Vnet for a secure communication, internet, and on-premise net
 <img width="978" height="1042" alt="Screenshot 2026-12-19 225119" src="https://github.com/user-attachments/assets/8d221992-06f2-469c-b7c3-03bb50ac5f7c" />
 
 
-<p> We will now head to the Networking category and make sure the virtual network is set to our newly added "active-directory-vnet". Once all that is done, we will click on Review + Create and move on to create our client virtual machine.
+<p> We will now head to the Networking category and make sure the virtual network is set to our newly added "active-directory-vnet". Once all that is done, we will click on Review + Create.
 </p>
+
+<img width="978" height="1042" alt="Screenshot 2026-12-19 231444" src="https://github.com/user-attachments/assets/c0101b5f-d68c-4dfa-96c7-97a8a5cffb48" />
+We will set our Domain Controller's NIC(Network Interface Card) Private IP address to be static. the reason being is for our client to receive the dc-1's Private IP address. We are configuring our dc-1 to also be a DNS server. We'll click on the NIC settings
+
+<img width="978" height="1042" alt="Screenshot 2026-12-19 231940" src="https://github.com/user-attachments/assets/29ce07a6-13f3-451d-b794-7d6fab6b56b3" />
+Click on ipconfig1
+
+<img width="978" height="1042" alt="Screenshot 2026-12-19 232148" src="https://github.com/user-attachments/assets/7231b7dc-14fc-40ff-8e4c-dff42036c31b" />
+Now we will set the Private IP address to be static. dc-1 private IP address in  10.0.1.4
 <br />
 
 <h2>Creating a Client virtual macine
