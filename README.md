@@ -177,6 +177,6 @@ Once logged in, we will open power shell.
 
 </p>
 <p>
-In Power shell, we will use the command prompt "ipconfig /all". The results show dc-1's Private IP address under DNS servers.
+In Power shell, we will use the command prompt "ipconfig /all". The results show dc-1's Private IP address under DNS servers. The Active Directory Infrastructure is now complete.
 </p>
 <br />
