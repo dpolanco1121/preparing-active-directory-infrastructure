@@ -155,9 +155,28 @@ We will need to restart client-1 virtual machine, so the updated DNS setting is 
 Once the client-1's virtual machine restarted, we will now log back in and attempt using it public IP address to ping dc-1's private IP address and ensure the ping is successful.
 <br />
 
+<p><img width="960" height="604" alt="Screenshot 2026-12-20 001420" src="https://github.com/user-attachments/assets/809d9124-79ba-4fb5-99fa-b8a8b08ec65e" />
+
+</p>
+<p>D
+Once logged in, we will open power shell.
+<br />
+
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img width="960" height="600" alt="Screenshot 2026-12-20 001711" src="https://github.com/user-attachments/assets/9f8a6e98-b55c-4198-99f6-b383cdf4c160" />
+
 </p>
 <p>
-Once logged in, we will open power shell
+ in Power shell, we will type the command prompt "ping 10.0.1.4" and press enter. The ping from client-1 to dc-1 has succeeded.
+<br />
+
+</h2> Make Sure client-1 is using dc-1 As The DNSS Server
+
+<p>
+<img width="960" height="600" alt="Screenshot 2026-12-20 002620" src="https://github.com/user-attachments/assets/cf580482-677b-44bc-afe5-6caac1bd8085" />
+
+</p>
+<p>
+In Power shell, we will use the command prompt "ipconfig /all". The results show dc-1's Private IP address under DNS servers.
+</p>
 <br />
