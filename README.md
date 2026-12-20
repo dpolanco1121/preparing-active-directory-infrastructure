@@ -53,10 +53,11 @@ Now we will create Vnet for a secure communication, internet, and on-premise net
 <p>
   <img width="908" height="1028" alt="Screenshot 2026-12-19 223458" src="https://github.com/user-attachments/assets/9f057d12-f71e-4fe5-a24d-ee8f9097efea" />
 
+   We will create a new virtual machine and name is "dc-1". for the image category, we will be musing "windows server2022".
+
 <img width="978" height="1042" alt="Screenshot 2026-12-19 225119" src="https://github.com/user-attachments/assets/8d221992-06f2-469c-b7c3-03bb50ac5f7c" />
 
 
-<p>
-  We will create a new virtual machine and name is "dc-1". for the image category, we will be musing "windows server2022". We will now head to the Networking category and make sure the virtual network is set to our newly added "active-directory-vnet". Once all that is done, we will click on Review + Create and move on to the next step
+<p> We will now head to the Networking category and make sure the virtual network is set to our newly added "active-directory-vnet". Once all that is done, we will click on Review + Create and move on to the next step
 </p>
 <br />
