@@ -53,7 +53,7 @@ Now we will create Vnet for a secure communication, internet, and on-premise net
 <p>
   <img width="908" height="1028" alt="Screenshot 2026-12-19 223458" src="https://github.com/user-attachments/assets/9f057d12-f71e-4fe5-a24d-ee8f9097efea" />
 
-   We will create a new virtual machine and name is "dc-1". This will also place this "Active-Directory-Lab" resource group. For the image category, we will be using "Windows Server 2022". 
+   We will create a new virtual machine and name is "dc-1". This will also place this "Active-Directory-Lab" resource group. For the image category, we will be using "Windows Server 2022".  
 
 <img width="978" height="1042" alt="Screenshot 2026-12-19 225119" src="https://github.com/user-attachments/assets/8d221992-06f2-469c-b7c3-03bb50ac5f7c" />
 
@@ -81,10 +81,49 @@ Now we will set the Private IP address to be static. dc-1 private IP address in 
   We will now go into the Networking category and make sure we set our virtual network to "active-directory-vent".  Once all that is done, we will click on Review + Create.
 <br />
 
+<h2>Loggin into dc-1 to disable the Windows Firewall to test connectivity between dc-1 and client-1
+<p>
+<img width="1236" height="1042" alt="Screenshot 2026-12-19 232624" src="https://github.com/user-attachments/assets/77a731e2-010f-4d89-8804-c258f527f617" />
+
+</p>
+<p>
+We will need dc-1's public IP address to remote login.
+</p>
+<br />
+
+<p>
+<img width="960" height="600" alt="Screenshot 2026-12-19 233458" src="https://github.com/user-attachments/assets/513af3a3-65a3-4b40-884b-494894556610" />
+
+</p>
+<p>
+Once logged in, we will right click the windows start menu, click run and type wf.msc to access Windows Firewall.
+</p>
+<br />
+
+<p>
+<img width="960" height="600" alt="Screenshot 2026-12-19 233926" src="https://github.com/user-attachments/assets/e2fe54c8-daca-4379-ad7b-381340b6c39d" />
+
+</p>
+<p>
+Once the Windows Firewall window pop-up, look for and click on "Windows Defender Firewall Properties".
+</p>
+<br />
+
+<p>
+<img width="960" height="600" alt="Screenshot 2026-12-19 234300" src="https://github.com/user-attachments/assets/cc0e7f7e-074f-48bd-b21b-1b08620e6807" />
+
+</p>
+<p>
+In properties, we will make sure to set the "Firewall State" to off on Domain Profile, Private Profile, and Public Profile. Once done, click apply, then ok.
+</p>
+<br />
+
+<h2> Set Client-1's DNS settings to dc-1's Private IP address
+
 <p>
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+In Azure, we go go to client 1's settings
 </p>
 <br />
