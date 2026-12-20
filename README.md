@@ -148,8 +148,16 @@ We will need to restart client-1 virtual machine, so the updated DNS setting is 
 
 </h2>Login to Client-1 and ping dc-1's private IP address
 <p>
+<img width="306" height="186" alt="Screenshot 2026-12-20 001018" src="https://github.com/user-attachments/assets/640dcf5f-04e9-4bce-9191-9717ae6230af" />
+
+</p>
+<p>
+Once the client-1's virtual machine restarted, we will now log back in and attempt using it public IP address to ping dc-1's private IP address and ensure the ping is successful.
+<br />
+
+<p>
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
-Once the client-1's virtual machine restarted, we will now log back in and attempt to ping dc-1's private IP address and ensure the ping is successful.
+Once logged in, we will open power shell
 <br />
