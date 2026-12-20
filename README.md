@@ -36,7 +36,7 @@ a step-by-step guide on how to create and prepare an Active Directory Infrastruc
 
 </p>
 <p>
-Creating a resource group will help organize to keep the resource we will be creating later to be placed in the same group. This resource group is going to be name "Active-Directory-Lab"
+Creating a resource group will help organize to keep the resource we will be creating later to be placed in the same group. This resource group is going to be name "Active-Directory-Lab".
 </p>
 <br />
 <h2>Create a Vnet
@@ -45,14 +45,18 @@ Creating a resource group will help organize to keep the resource we will be cre
 
 </p>
 <p>
-Now we will create Vnet for a secure communication, internet, and on-premise network for our virtual machine that we will be creating
+Now we will create Vnet for a secure communication, internet, and on-premise network for our virtual machine that we will be creating.
 </p>
 <br />
 
+<h2>Creating a Domain Control virtual macine
 <p>
-<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
-</p>
+  <img width="908" height="1028" alt="Screenshot 2026-12-19 223458" src="https://github.com/user-attachments/assets/9f057d12-f71e-4fe5-a24d-ee8f9097efea" />
+
+<img width="978" height="1042" alt="Screenshot 2026-12-19 225119" src="https://github.com/user-attachments/assets/8d221992-06f2-469c-b7c3-03bb50ac5f7c" />
+
+
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+  We will create a new virtual machine and name is "dc-1". for the image category, we will be musing "windows server2022". We will now head to the Networking category and make sure the virtual network is set to our newly added "active-directory-vnet". Once all that is done, we will click on Review + Create and move on to the next step
 </p>
 <br />
