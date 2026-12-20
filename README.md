@@ -25,8 +25,8 @@ a step-by-step guide on how to create and prepare an Active Directory Infrastruc
 
 - Set up a Domain Controller virtual machine in Azure
 - Set up a client Virtual machine
-- ping client to domain control to confirm connection
-- confirm client has succeeded in adopting the domain controller's private IP address under DNS server
+- Ping client to domain control to confirm connection
+- Confirm client has succeeded in adopting the domain controller's private IP address under DNS server
 
 <h2>Create a Resource Group
 
