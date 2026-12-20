@@ -71,7 +71,7 @@ Click on ipconfig1
 Now we will set the Private IP address to be static. dc-1 private IP address in  10.0.1.4
 <br />
 
-<h2>Creating a Client Virtual Macin</h2>
+<h2>Creating a Client Virtual Machine</h2>
 <p>
 <img width="978" height="984" alt="Screenshot 2026-12-19 230304" src="https://github.com/user-attachments/assets/9f38406f-de0d-49bd-a2af-78939b6de657" />
 </p> We will create a new virtual machine and name is "client-1". This will also place this "Active-Directory-Lab" resource group. For the image category, we will be using "Windows 11 Pro".
@@ -152,7 +152,7 @@ We will need to restart client-1 virtual machine, so the updated DNS setting is 
 
 </p>
 <p>
-Once the client-1's virtual machine restarted, we will now log back in and attempt using it public IP address to ping dc-1's private IP address and ensure the ping is successful.
+Once the client-1's virtual machine restarts, we will now log back in and attempt using it public IP address to ping dc-1's private IP address and ensure the ping is successful.
 <br />
 
 <p><img width="960" height="604" alt="Screenshot 2026-12-20 001420" src="https://github.com/user-attachments/assets/809d9124-79ba-4fb5-99fa-b8a8b08ec65e" />
