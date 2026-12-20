@@ -28,14 +28,14 @@ a step-by-step guide on how to create and prepare an Active Directory Infrastruc
 - ping client to domain control to confirm connection
 - Step 4
 
-<h2>Active Directory Infrastructure Set up
+<h2>Create a Resource Group
 
 <p>
 <img width="979" height="1028" alt="Screenshot 2026-12-19 221557 - Copy" src="https://github.com/user-attachments/assets/108b24cb-1636-4ffd-b972-79c3268a78df" />
 
 </p>
 <p>
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+Creating a resource group will help organize to keep the resource we will be creating later to be placed in the same group. This resource group is going to be name "Active-Directory-Lab
 </p>
 <br />
 
