@@ -19,7 +19,7 @@ a step-by-step guide on how to create and prepare an Active Directory Infrastruc
 <h2>Operating Systems Used </h2>
 
 - Windows Server 2022
-- Windows 10 (21H2)
+- Windows 11 Pro (25H2)
 
 <h2>Steps for Active Directory and Infrastructure</h2>
 
@@ -53,11 +53,29 @@ Now we will create Vnet for a secure communication, internet, and on-premise net
 <p>
   <img width="908" height="1028" alt="Screenshot 2026-12-19 223458" src="https://github.com/user-attachments/assets/9f057d12-f71e-4fe5-a24d-ee8f9097efea" />
 
-   We will create a new virtual machine and name is "dc-1". for the image category, we will be musing "windows server2022".
+   We will create a new virtual machine and name is "dc-1". This will also place this "Active-Directory-Lab" resource group. For the image category, we will be using "Windows Server 2022". 
 
 <img width="978" height="1042" alt="Screenshot 2026-12-19 225119" src="https://github.com/user-attachments/assets/8d221992-06f2-469c-b7c3-03bb50ac5f7c" />
 
 
-<p> We will now head to the Networking category and make sure the virtual network is set to our newly added "active-directory-vnet". Once all that is done, we will click on Review + Create and move on to the next step
+<p> We will now head to the Networking category and make sure the virtual network is set to our newly added "active-directory-vnet". Once all that is done, we will click on Review + Create and move on to create our client virtual machine.
+</p>
+<br />
+
+<h2>Creating a Client virtual macine
+<p>
+<img width="978" height="984" alt="Screenshot 2026-12-19 230304" src="https://github.com/user-attachments/assets/9f38406f-de0d-49bd-a2af-78939b6de657" />
+</p> We will create a new virtual machine and name is "client-1". This will also place this "Active-Directory-Lab" resource group. For the image category, we will be using "Windows 11 Pro".
+<p>
+ <img width="978" height="1042" alt="Screenshot 2026-12-19 230406" src="https://github.com/user-attachments/assets/6608f1dc-fd3b-40a8-beb9-6cfbc4b1d183" />
+</p>
+  We will now go into the Networking category and make sure we set our virtual network to "active-directory-vent".  Once all that is done, we will click on Review + Create.
+<br />
+
+<p>
+<img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+</p>
+<p>
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
 </p>
 <br />
