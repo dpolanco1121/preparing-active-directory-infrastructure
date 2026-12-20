@@ -21,7 +21,7 @@ a step-by-step guide on how to create and prepare an Active Directory Infrastruc
 - Windows Server 2022
 - Windows 11 Pro (25H2)
 
-<h2>Steps for Active Directory and Infrastructure</h2>
+<h2>Steps For Active Directory And Infrastructure</h2>
 
 - Set up a Domain Controller virtual machine in Azure
 - Set up a client Virtual machine
@@ -49,7 +49,7 @@ Now we will create Vnet for a secure communication, internet, and on-premise net
 </p>
 <br />
 
-<h2>Creating a Domain Control virtual macine
+<h2>Creating A Domain Control Virtual Machine</h2>
 <p>
   <img width="908" height="1028" alt="Screenshot 2026-12-19 223458" src="https://github.com/user-attachments/assets/9f057d12-f71e-4fe5-a24d-ee8f9097efea" />
 
@@ -71,7 +71,7 @@ Click on ipconfig1
 Now we will set the Private IP address to be static. dc-1 private IP address in  10.0.1.4
 <br />
 
-<h2>Creating a Client virtual macine
+<h2>Creating a Client Virtual Macin</h2>
 <p>
 <img width="978" height="984" alt="Screenshot 2026-12-19 230304" src="https://github.com/user-attachments/assets/9f38406f-de0d-49bd-a2af-78939b6de657" />
 </p> We will create a new virtual machine and name is "client-1". This will also place this "Active-Directory-Lab" resource group. For the image category, we will be using "Windows 11 Pro".
@@ -81,7 +81,7 @@ Now we will set the Private IP address to be static. dc-1 private IP address in 
   We will now go into the Networking category and make sure we set our virtual network to "active-directory-vent".  Once all that is done, we will click on Review + Create.
 <br />
 
-<h2>Loggin into dc-1 to disable the Windows Firewall to test connectivity between dc-1 and client-1
+<h2>Log Into dc-1 To Disable The Windows Firewall To Test Connectivity Between dc-1 And client-1
 <p>
 <img width="1236" height="1042" alt="Screenshot 2026-12-19 232624" src="https://github.com/user-attachments/assets/77a731e2-010f-4d89-8804-c258f527f617" />
 
@@ -118,7 +118,7 @@ In properties, we will make sure to set the "Firewall State" to off on Domain Pr
 </p>
 <br />
 
-<h2> Set Client-1's DNS settings to dc-1's Private IP address
+<h2>Set Client-1's DNS settings to dc-1's Private IP address</h2>
 
 <p><img width="1236" height="1042" alt="Screenshot 2026-12-19 235219" src="https://github.com/user-attachments/assets/2129ef7b-4682-4a98-855c-30fcdc0261b5" />
 
@@ -146,7 +146,7 @@ We will need to restart client-1 virtual machine, so the updated DNS setting is 
 </p>
 <br />
 
-</h2>Login to Client-1 and ping dc-1's private IP address
+<h2>Log Into Client-1 And Ping dc-1's Private IP Address</h2>
 <p>
 <img width="306" height="186" alt="Screenshot 2026-12-20 001018" src="https://github.com/user-attachments/assets/640dcf5f-04e9-4bce-9191-9717ae6230af" />
 
@@ -167,10 +167,10 @@ Once logged in, we will open power shell.
 
 </p>
 <p>
- in Power shell, we will type the command prompt "ping 10.0.1.4" and press enter. The ping from client-1 to dc-1 has succeeded.
+ In Power shell, we will type the command prompt "ping 10.0.1.4" and press enter. The ping from client-1 to dc-1 has succeeded.
 <br />
 
-</h2> Make Sure client-1 is using dc-1 As The DNSS Server
+</h2>Make Sure client-1 is using dc-1 As The DNSS Server</h2>
 
 <p>
 <img width="960" height="600" alt="Screenshot 2026-12-20 002620" src="https://github.com/user-attachments/assets/cf580482-677b-44bc-afe5-6caac1bd8085" />
