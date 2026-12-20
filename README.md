@@ -120,10 +120,36 @@ In properties, we will make sure to set the "Firewall State" to off on Domain Pr
 
 <h2> Set Client-1's DNS settings to dc-1's Private IP address
 
+<p><img width="1236" height="1042" alt="Screenshot 2026-12-19 235219" src="https://github.com/user-attachments/assets/2129ef7b-4682-4a98-855c-30fcdc0261b5" />
+
+</p>
+<p>
+In Azure, we go go to client 1's Network Settings. click of on client-1's virtual NIC
+</p>
+<br />
+
+<p>
+<img width="1236" height="1042" alt="Screenshot 2026-12-19 235725" src="https://github.com/user-attachments/assets/3a5e15a7-582f-479f-a349-d8daa01df846" />
+
+</p>
+<p>
+in the NIC setting, we well click the DNS server. On DNS server, we will select custom and add the Domain controller(dc-1)' Private IP Address 10.0.1.4. Will click apply.
+</p>
+<br />
+
+<p>
+<img width="942" height="1042" alt="Screenshot 2026-12-20 000152" src="https://github.com/user-attachments/assets/e5d4d358-3be2-464c-a984-0933ea18a95a" />
+
+</p>
+<p>
+We will need to restart client-1 virtual machine, so the updated DNS setting is applied
+</p>
+<br />
+
+</h2>Login to Client-1 and ping dc-1's private IP address
 <p>
 <img src="https://i.imgur.com/DJmEXEB.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 <p>
-In Azure, we go go to client 1's settings
-</p>
+Once the client-1's virtual machine restarted, we will now log back in and attempt to ping dc-1's private IP address and ensure the ping is successful.
 <br />
