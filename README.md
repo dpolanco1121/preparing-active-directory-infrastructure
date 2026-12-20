@@ -36,7 +36,7 @@ a step-by-step guide on how to create and prepare an Active Directory Infrastruc
 
 </p>
 <p>
-Creating a resource group will help organize to keep the resource we will be creating later to be placed in the same group. This resource group is going to be name "Active-Directory-Lab
+Creating a resource group will help organize to keep the resource we will be creating later to be placed in the same group. This resource group is going to be name "Active-Directory-Lab"
 </p>
 <br />
 
