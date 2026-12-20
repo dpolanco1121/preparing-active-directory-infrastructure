@@ -31,7 +31,8 @@ a step-by-step guide on how to create and prepare an Active Directory Infrastruc
 <h2>Create a Resource Group
 
 <p>
-<img width="979" height="1028" alt="Screenshot 2026-12-19 221557 - Copy" src="https://github.com/user-attachments/assets/108b24cb-1636-4ffd-b972-79c3268a78df" />
+<img width="979" height="997" alt="Screenshot 2026-12-19 221557 - Copy" src="https://github.com/user-attachments/assets/390717aa-fa43-4670-9ab9-5bb7e8edd5cb" />
+
 
 </p>
 <p>
