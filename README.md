@@ -39,7 +39,7 @@ a step-by-step guide on how to create and prepare an Active Directory Infrastruc
 Creating a resource group will help organize to keep the resource we will be creating later to be placed in the same group. This resource group is going to be name "Active-Directory-Lab"
 </p>
 <br />
-
+<h2>Create a Vnet
 <p>
 <img width="908" height="970" alt="Screenshot 2026-12-19 222704" src="https://github.com/user-attachments/assets/b836ae51-b1f4-4081-8697-0de7c6427f21" />
 
