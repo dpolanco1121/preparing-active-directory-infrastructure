@@ -7,7 +7,7 @@ A step-by-step guide on how to create and prepare an Active Directory Infrastruc
 
 <h2>Video Demonstration</h2>
 
-- ### [YouTube: How to Deploy on-premises Active Directory within Azure Compute](https://www.youtube.com)
+- ### [Creating a Active Directory Infrastructure](https://www.youtube.com)
 
 <h2>Environments and Technologies Used</h2>
 
