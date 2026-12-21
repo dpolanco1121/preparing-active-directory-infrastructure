@@ -7,7 +7,7 @@ A step-by-step guide on how to create and prepare an Active Directory Infrastruc
 
 <h2>Video Demonstration</h2>
 
-- ### [Creating a Active Directory Infrastructure](https://youtu.be/kAp9R74AifY)
+- ### [Creating an Active Directory Infrastructure](https://youtu.be/kAp9R74AifY)
 
 <h2>Environments and Technologies Used</h2>
 
