@@ -2,7 +2,7 @@
 <img src="https://i.imgur.com/pU5A58S.png" alt="Microsoft Active Directory Logo">
 </p>
 
-A step-by-step guide on how to create and prepare an Active Directory Infrastructure in Azure. We are going to manage accounts, passwords, permmisions,etc.<br />
+A step-by-step guide on how to create and prepare an Active Directory Infrastructure in Azure.<br />
 
 
 <h2>Video Demonstration</h2>
@@ -177,6 +177,6 @@ Once logged in, we will open power shell.
 
 </p>
 <p>
-In Power shell, we will use the command prompt "ipconfig /all". The results show dc-1's Private IP address under DNS servers. The Active Directory Infrastructure is now complete.
+In Power shell, we will use the command prompt "ipconfig /all". The results show dc-1's Private IP address under DNS servers. The Active Directory Infrastructure is now complete. Be sure to delete your virtual machines if you are not going to be using them any longer.
 </p>
 <br />
